@@ -35,9 +35,9 @@ Focus on high-performing product categories, learn from the profitability of the
 
 ## Files Included
 
-- `ApnoMart_Dashboard.pdf` – Exported dashboard
-- `ApnoMart_Executive_Dashboard.pbix` – Editable Power BI project
-- `ApnoMart_Business_Insights.pdf` – Business insights and recommendations
+- `ApnoMart_Executive_DashBoard.pdf` – Exported Power BI dashboard
+- `ApnoMart_Executive_DashBoard.pbix` – Editable Power BI project
+- `ApnoMart – Business Insights & Strategic Recommendations.pdf` – Business insights and strategic recommendations
 
 ## AI Usage
 
